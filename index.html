@@ -1,0 +1,187 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Personal Portfolio Website</title> 
+    <link rel="stylesheet" href="style.css"> 
+    <script src="https://kit.fontawesome.com/c4254e24a8.js" crossorigin="anonymous"></script> 
+</head> 
+<body> 
+<div id="header"> 
+    <div class="container"> 
+        <nav> 
+            <img src="images/logo.png" class="logo"> 
+            <ul id="sidemenu"> 
+                <li><a href="#header">Home</a></li> 
+                <li><a href="#about">About</a></li> 
+                <li><a href="#services">Services</a></li> 
+                <li><a href="#portfolio">My Work</a></li> 
+                <li><a href="#contact">Contact</a></li> 
+                <i class="fas fa-times" onclick="closemenu()"></i> 
+            </ul> 
+            <i class="fas fa-bars" onclick="openmenu()"></i> 
+        </nav> 
+        <div class="header-text"> 
+            <p>UI/UX Designer</p> 
+            <h1>Hi,I'm<span>Victoria</span><br>From India</h1> 
+        </div> 
+    </div> 
+</div> 
+<!-- -----------about---------- --> 
+<div id="about"> 
+    <div class="container"> 
+        <div class="row"> 
+            <div class="about-col-1"> 
+                <img src="images/user.png"> 
+            </div> 
+            <div class="about-col-2"> 
+                <h1 class="sub-title">About Me</h1> 
+                <p>I'm Victoria, a passionate and vesatile individual with a background in both engineering and design. I hold a  
+                    Bachelor's degree in Technology(BTech) and a Master's degree in Technology 
+(Mtech).Driven by a curiosity to blend                      technology with creativity, I pursued additional training in UI/UX design, mastering the art of creating intuitive                     and visually appealing user interfaces. My journey in design has equipped me with the skills to understand user                      behaviour, conduct user research, and translate insights into compelling design solutions. </p> 
+ 
+                <div class="tab-titles"> 
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p> 
+                    <p class="tab-links" onclick="opentab('experience')">Experience</p> 
+                    <p class="tab-links" onclick="opentab('education')">Education</p> 
+                </div> 
+                <div class="tab-contents active-tab" id="skills"> 
+                    <ul> 
+                        <li><span>UI/UX</span><br>Designing Web/App interfaces</li> 
+                        <li><span>Web Development</span><br>Web app Development</li> 
+                        <li><span>App Development</span><br>Building Android/iOS apps</li> 
+                    </ul> 
+                </div> 
+                <div class="tab-contents" id="experience"> 
+                    <ul> 
+                        <li><span>2023 - Current</span><br>UI/UX Design Training at Interaction Design 
+Foundation (IDF) Online</li> 
+                        <li><span>2021 - 2023</span><br>Designing Web/App interfaces internship at Google.</li> 
+                        <li><span>2019 - 2021</span><br>Web app Development internship at Google.</li> 
+                        <li><span>2018 - 2019</span><br>Building Android/iOS apps internship at google/apple.</li> 
+                    </ul> 
+                </div> 
+                <div class="tab-contents" id="education"> 
+                    <ul> 
+                        <li><span>2020</span><br>UI/UX Design Training at Interaction Design Foundation (IDF) Online</li> 
+                        <li><span>2018</span><br>MTech from University of Oxford UK.</li>                         <li><span>2014</span><br>BTech from NBKRIST India.</li> 
+                    </ul> 
+                </div> 
+            </div> 
+        </div> 
+    </div> 
+</div> 
+<!-- ---------services---------------- --> 
+<div id="services"> 
+    <div class="container"> 
+        <h1 class="sub-title">My Services</h1> 
+        <div class="services-list"> 
+            <div> 
+                <i class="fas fa-code"></i> 
+                <h2>Web Design</h2> 
+                <p>It involves the creation and arrangement of visual elements, user interfaces, and content on websites to optimize                      user experience and achieve specific objectives.</p> 
+                <a href="web.html">Learn more</a> 
+            </div> 
+            <div> 
+                <i class="fas fa-crop-alt"></i> 
+                <h2>UI/UX Design</h2> 
+                <p>It combines visual and interactive elements to craft digital experiences that are intuitive, aesthetically                  pleasing, and tailored to meet the needs and expectations of users.</p>                 <a href="UIorUX.html">Learn more</a> 
+            </div> 
+            <div> 
+                <i class="fab fa-app-store"></i> 
+                <h2>App Design</h2> 
+                <p>It integrates visual aesthetics, usability principles, and user-centric functionality to create digital                  experiences that engage and fulfill the needs of users.</p> 
+                <a href="app.html">Learn more</a> 
+            </div> 
+        </div> 
+    </div> 
+</div> 
+<!-- ----------portfolio------------ --> 
+<div id="portfolio"> 
+    <div class="container"> 
+        <h1 class="sub-title">My Work</h1> 
+        <div class="work-list"> 
+            <div class="work"> 
+                <img src="images/work-1.png"> 
+                <div class="layer"> 
+                    <h3>Social Media App</h3> 
+                    <p>The app connects you yo the talented people around the world. Download it from play store.</p> 
+                    <a href=" https://www.instagram.com/"><i class="fas fa-external-link-alt"></i></a> 
+                </div> 
+            </div> 
+            <div class="work"> 
+                <img src="images/work-2.png"> 
+                <div class="layer"> 
+                    <h3>Music App</h3> 
+                    <p>The app connects you yo the talented people around the world. Download it from play store.</p> 
+                    <a href=" https://www.wynk.in/music"><i class="fas fa-external-link-alt"></i></a> 
+                </div> 
+            </div> 
+            <div class="work"> 
+                <img src="images/work-3.png"> 
+                <div class="layer"> 
+                    <h3>Online Shopping App</h3> 
+                    <p>The app connects you yo the talented people around the world. Download it from play store.</p> 
+                    <a href="https://www.walmart.com/"><i class="fas fa-external-link-alt"></i></a> 
+                </div> 
+            </div> 
+        </div> 
+    </div> 
+</div> 
+<!-- ----------contact------------- --> 
+<div id="contact"> 
+    <div class="container"> 
+        <div class="row"> 
+            <div class="contact-left"> 
+                <h1 class="sub-title">Contact Me</h1> 
+                <p><i class="fas fa-paper-plane"></i> contact@example.com</p> 
+                <p><i class="fas fa-phone-square-alt"></i> 0123456789</p> 
+                <div class="social-icons"> 
+                    <a href="https://facebook.com/"><i class="fab fa-facebook"></i></a> 
+                    <a href=""><i class="fab fa-twitter-square"></i></a> 
+                    <a href=""><i class="fab fa-instagram"></i></a> 
+                    <a href=""><i class="fab fa-linkedin"></i></a> 
+                </div> 
+                <a href="images/My CV.pdf" download class="btn btn2">Download CV</a> 
+            </div> 
+            <div class="contact-right"> 
+                <form action="submit.php" method="post"> 
+                    <input type="text" name="name" placeholder="Your Name" required> 
+                    <input type="email" name="email" placeholder="Your Email" required> 
+                    <textarea name="message" rows="6" placeholder="Your Message"></textarea> 
+                    <button type="submit" class="btn btn2">Submit</button> 
+                </form> 
+                <span id="msg"></span> 
+            </div> 
+        </div> 
+    </div> 
+    <div class="copyright"> 
+        <p>Btech II year <i>Web Technologies</i> Project</p> 
+    </div> 
+</div> 
+ 
+ 
+ 
+<script> 
+ 
+    var tablinks = document.getElementsByClassName("tab-links");     var tabcontents = document.getElementsByClassName("tab-contents");     function opentab(tabname){         for(tablink of tablinks){             tablink.classList.remove("active-link"); 
+        } 
+        for(tabcontent of tabcontents){             tabcontent.classList.remove("active-tab"); 
+        } 
+        event.currentTarget.classList.add("active-link");         document.getElementById(tabname).classList.add("active-tab");ssssss 
+    } 
+ 
+</script> 
+<script> 
+ 
+    var sidemeu = document.getElementById("sidemenu"); 
+ 
+    function openmenu(){         sidemeu.style.right = "0"; 
+    } 
+    function closemenu(){         sidemeu.style.right = "-200px"; 
+    } 
+</script> 
+</body> 
+</html> 
